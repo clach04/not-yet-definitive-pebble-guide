@@ -306,6 +306,7 @@ https://pebble.gitbooks.io/learning-c-with-pebble/content/
 #### Tutorials
 
   * NiVZ78 Pebble Tutorials https://nivz78.wordpress.com/2016/10/24/introduction/
+  * [Centering bitmap digits in C](https://github.com/Norulab/pebble-papier#centering-bitmap-digits-in-c) - Measure and draw a Pebble watchface as the time changes from 9:59 to 10:00.
 
 ## Rebble Services Notes
 
